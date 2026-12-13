@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Portafolio de Miguel Hiciano, técnico en electrónica y desarrollador de sistemas embebidos e IoT en República Dominicana.">
+<title>Miguel Hiciano · Electrónica e IoT</title>
+<style>
+:root{color-scheme:dark;--bg:#111616;--panel:#192120;--ink:#f0f4ee;--muted:#adbcb6;--line:#35443e;--accent:#cbfb82}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.6 system-ui,sans-serif}a{color:inherit}a:focus-visible{outline:2px solid var(--accent);outline-offset:5px}a:hover{color:var(--accent)}.wrap{width:min(1120px,calc(100% - 3rem));margin-inline:auto}.top{border-bottom:1px solid var(--line)}.top .wrap,footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding-block:1.1rem}.brand{font-weight:750;text-decoration:none}.brand span{color:var(--accent);margin-right:.65rem}nav{display:flex;gap:clamp(.75rem,3vw,2rem);flex-wrap:wrap}nav a{font-size:.9rem;text-decoration:none;color:var(--muted)}.hero{display:grid;grid-template-columns:1.25fr 1fr;align-items:center;gap:clamp(2rem,6vw,6rem);padding-block:clamp(3.5rem,8vw,7rem)}.eyebrow,.tags,.stamp{font:600 .875rem/1.5 ui-monospace,monospace;color:var(--accent);letter-spacing:.055em}.eyebrow{text-transform:uppercase}h1,h2,h3,p{margin:0}h1{font-size:clamp(3.3rem,8.4vw,7.15rem);line-height:.91;letter-spacing:-.085em;margin-block:1rem 1.35rem}h2{font-size:clamp(2.3rem,5vw,4rem);line-height:1;letter-spacing:-.065em;margin-bottom:1.75rem}h3{font-size:1.3rem;line-height:1.25;letter-spacing:-.025em}.lead{color:var(--muted);max-width:50ch;margin-bottom:1.6rem;font-size:1.06rem}.actions{display:flex;gap:.7rem;flex-wrap:wrap}.button{display:inline-flex;align-items:center;min-height:46px;padding:.55rem 1rem;border:1px solid var(--line);border-radius:5px;font-weight:700;text-decoration:none}.primary{background:var(--accent);color:#16210e;border-color:var(--accent)}.primary:hover{background:#e5ffbd;color:#16210e}.board{position:relative;display:grid;place-items:center;min-height:350px;overflow:hidden;border:1px solid #4b604b;border-radius:12px;background-color:#1c2c23;background-image:radial-gradient(ellipse at center,#8ec46c25,transparent 72%),linear-gradient(#98c08e1c 1px,transparent 1px),linear-gradient(90deg,#98c08e1c 1px,transparent 1px);background-size:auto,22px 22px,22px 22px}.chip{position:relative;display:grid;place-items:center;width:42%;aspect-ratio:1;border:1px solid #829d72;border-radius:7px;background:#17231d;box-shadow:0 0 0 10px #233429,0 0 0 11px #536d4f,0 12px 40px #080f0b;border-bottom-width:4px;font-weight:850;font-size:clamp(2.4rem,6.5vw,5rem);letter-spacing:-.09em;color:var(--accent)}.chip:before,.chip:after{content:"";position:absolute;width:105%;height:68%;background:repeating-linear-gradient(180deg,#91b17c 0 3px,transparent 3px 12px);z-index:0;pointer-events:none}.chip:before{right:calc(100% + 11px)}.chip:after{left:calc(100% + 11px)}.stamp{position:absolute;inset:auto 1rem 1rem;color:#c0d6b2}.metrics{display:grid;grid-template-columns:repeat(3,1fr);border-block:1px solid var(--line)}.metric{padding:1.15rem clamp(.75rem,3vw,2rem);color:var(--muted)}.metric+.metric{border-left:1px solid var(--line)}.metric strong{display:block;font-size:clamp(1.65rem,4vw,2.8rem);line-height:1.2;color:var(--accent);letter-spacing:-.06em}.section{padding-block:clamp(3.6rem,7vw,6rem);border-bottom:1px solid var(--line);scroll-margin-top:1rem}.skill-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:8px;overflow:hidden}.skill,.project{background:var(--panel);padding:clamp(1.15rem,3vw,1.8rem)}.skill p,.project p,.role p,.contact p{color:var(--muted);margin-top:.55rem}.projects{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}.project{border:1px solid var(--line);border-top:3px solid #7fa95e;border-radius:8px;display:flex;flex-direction:column;align-items:flex-start}.project h3{margin-top:.65rem}.project p:not(.tags){flex:1}.project a{margin-top:1.1rem;text-underline-offset:.3em}.role{display:grid;grid-template-columns:1.25fr 1fr;gap:.35rem 2rem;padding:1rem 0;border-top:1px solid var(--line)}.role p{margin:0}.contact .button{margin-top:1.1rem}footer{color:var(--muted)}footer a{font-size:.9rem;text-underline-offset:.25em}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.board{min-height:270px}.chip{width:30%;min-width:100px}.skill-grid{grid-template-columns:repeat(2,1fr)}}@media(max-width:480px){.wrap{width:calc(100% - 2rem)}.top .wrap{align-items:flex-start;flex-direction:column}.projects,.role,.skill-grid{grid-template-columns:1fr}.metric{font-size:.85rem;padding-inline:.5rem}.board{min-height:235px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body id="inicio">
+<header class="top"><div class="wrap">
+<a class="brand" href="#inicio"><span aria-hidden="true">MH</span>Miguel Hiciano</a>
+<nav aria-label="Principal"><a href="#habilidades">Habilidades</a><a href="#proyectos">Proyectos</a><a href="#experiencia">Experiencia</a><a href="#contacto">Contacto</a></nav>
+</div></header>
+<main class="wrap">
+<section class="hero" aria-labelledby="titulo">
+<div>
+<p class="eyebrow">Electrónica · Sistemas embebidos · IoT</p>
+<h1 id="titulo">Miguel<br>Hiciano</h1>
+<p class="lead">Soy técnico en electrónica y desarrollador de sistemas embebidos. Combino el diagnóstico y la reparación a nivel de componente con el desarrollo de firmware y soluciones IoT para entornos industriales.</p>
+<div class="actions"><a class="button primary" href="#proyectos">Ver proyectos</a><a class="button" href="#contacto">Contactar</a></div>
+</div>
+<div class="board" aria-hidden="true"><div class="chip">MH</div><span class="stamp">HARDWARE / FIRMWARE</span></div>
+</section>
+<section class="metrics" aria-label="Experiencia en cifras">
+<div class="metric"><strong>5+ años</strong>de experiencia profesional</div>
+<div class="metric"><strong>40</strong>tarjetas reparadas por día en Encore</div>
+<div class="metric"><strong>35</strong>servicios al mes en promedio en E-Business Tek</div>
+</section>
+<section class="section" id="habilidades" aria-labelledby="titulo-habilidades">
+<h2 id="titulo-habilidades">Habilidades técnicas</h2>
+<div class="skill-grid">
+<article class="skill"><h3>Sistemas embebidos e IoT</h3><p>Firmware, Arduino, Raspberry Pi y selección de microcontroladores, computadoras de placa única y periféricos.</p></article>
+<article class="skill"><h3>Programación y datos</h3><p>Python, MicroPython, PostgreSQL y desarrollo, localización y migración de módulos en Odoo 11 y 12.</p></article>
+<article class="skill"><h3>Diagnóstico y reparación</h3><p>Reparación de tarjetas a nivel de componente, soldadura SMD, pruebas y mantenimiento preventivo y correctivo.</p></article>
+<article class="skill"><h3>Equipos biomédicos</h3><p>Instalación y mantenimiento de tomógrafos dentales, electrocardiógrafos y ventiladores mecánicos.</p></article>
+<article class="skill"><h3>Protocolos y conectividad</h3><p>I²C, SPI, UART, MQTT, Wi-Fi y Bluetooth.</p></article>
+<article class="skill"><h3>Impresión y fabricación</h3><p>Soporte técnico para impresoras de gran formato Epson y KingJet e impresión 3D.</p></article>
+</div>
+</section>
+<section class="section" id="proyectos" aria-labelledby="titulo-proyectos">
+<h2 id="titulo-proyectos">Proyectos IoT</h2>
+<div class="projects">
+<article class="project"><div class="tags">ESP8266 · MicroPython · Wi-Fi</div><h3>Disparador para Xiaomi YI</h3><p>Dispositivo portátil con conectividad Wi-Fi para disparar una cámara de acción Xiaomi YI.</p><a href="https://github.com/MikeHiciano/yi_shooter">Ver código del disparador en GitHub</a></article>
+<article class="project"><div class="tags">ESP32 · MicroPython · Wi-Fi · Telegram</div><h3>Alcoholímetro portátil</h3><p>Prototipo que envía un mensaje por Telegram cuando la medición no se realiza adecuadamente.</p><a href="https://github.com/MikeHiciano/portable_alcoholmeter">Ver código del alcoholímetro en GitHub</a></article>
+</div>
+</section>
+<section class="section" id="experiencia" aria-labelledby="titulo-experiencia">
+<h2 id="titulo-experiencia">Experiencia profesional</h2>
+<div class="role"><h3>Tecnimédica SRL</h3><p>Técnico biomédico · 2024–2026</p></div>
+<div class="role"><h3>E-Business Tek</h3><p>Técnico en electrónica · 2023–2024</p></div>
+<div class="role"><h3>Encore Repair Services</h3><p>Técnico electrónico II · 2021–2022</p></div>
+<div class="role"><h3>Tracemark Technologies SRL</h3><p>Desarrollador de software embebido · 2021–2022</p></div>
+<div class="role"><h3>Iterativo</h3><p>Desarrollador Odoo · 2018–2020</p></div>
+<div class="role"><h3>Formación en UTESA</h3><p>Ingeniería Electrónica · En curso</p></div>
+</section>
+<section class="section contact" id="contacto" aria-labelledby="titulo-contacto">
+<h2 id="titulo-contacto">Contacto</h2>
+<p>Santo Domingo Este, República Dominicana</p>
+<a class="button primary" href="mailto:mike29hiciano@gmail.com">Escríbeme por correo</a>
+</section>
+</main>
+<footer><div class="wrap"><span>Miguel Hiciano</span><a href="#inicio">Volver al inicio</a></div></footer>
+</body>
+</html>
